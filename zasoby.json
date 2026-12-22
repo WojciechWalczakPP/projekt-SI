@@ -1,0 +1,172 @@
+{
+  "ui": {
+    "window_title": "Co obejrzeć na Netflixie?",
+    "btn_next": "Dalej",
+    "btn_back": "Wstecz",
+    "btn_restart": "Zacznij od nowa",
+    "rec_header": "Rekomendowany serial:",
+    "time_label": "Czas oglądania (w przybliżeniu):",
+    "error_select": "Wybierz co najmniej jedną opcję.",
+    "error_history": "Nie udało się odtworzyć odpowiedzi. Wybierz „Zacznij od nowa”."
+  },
+  "pytania": {
+    "gatunek": "Na co masz ochotę? Zaznacz oba gatunki, jeśli chcesz je połączyć.",
+    "fantastyka": "Lubisz science fiction lub zjawiska nadprzyrodzone?",
+    "brutalnosc": "Czy akceptujesz krwawe sceny?",
+    "zombie": "Czy lubisz seriale o zombie?",
+    "wampiry": "Czy interesują Cię wampiry?",
+    "brytyjczycy": "Czy chcesz oglądać brytyjskich bohaterów?",
+    "polityka": "Czy interesuje Cię polityka?",
+    "akcja": "Czy zależy Ci na szybkiej akcji?",
+    "romans": "Czy interesuje Cię romans wywołujący skandal?",
+    "ton": "Jaki ton opowieści o polityce wolisz?",
+    "wzruszenia": "Czy masz ochotę na serial, przy którym można się rozpłakać?",
+    "futbol": "Czy lubisz futbol amerykański?",
+    "szpital": "Czy interesują Cię historie ze szpitala?",
+    "kryminal": "Czy lubisz seriale kryminalne?",
+    "przestepcy": "Czy kibicujesz przestępcom?",
+    "sledztwo": "Co bardziej interesuje Cię w śledztwach?",
+    "metamfetamina": "Czy interesuje Cię fabuła związana z produkcją metamfetaminy?",
+    "sceneria": "Gdzie ma się rozgrywać akcja komediodramatu?",
+    "moralnosc": "Czy lubisz bohaterów o wątpliwej moralności?",
+    "relacje": "Kogo wolisz oglądać?",
+    "bohaterki": "Czy lubisz silne postacie kobiece?",
+    "handel": "Czy chcesz, żeby bohaterka zajmowała się sprzedażą narkotyków?",
+    "aktorka": "Którą aktorkę wolisz?",
+    "praca": "Czy lubisz humor związany z pracą w biurze?",
+    "liceum": "Chcesz zobaczyć Jamesa Franco i Setha Rogena w rolach licealistów?",
+    "spotkania": "Gdzie mają się spotykać przyjaciele z Nowego Jorku?"
+  },
+  "opcje": {
+    "dramat": "Dramat",
+    "komedia": "Komedia",
+    "tak": "Tak",
+    "nie": "Nie",
+    "optymistyczny": "Optymistyczny",
+    "cyniczny": "Cyniczny",
+    "dowody": "Badanie dowodów",
+    "psychologia": "Psychologia i profilowanie",
+    "miasteczko": "Małe miasteczko",
+    "wiezienie": "Więzienie",
+    "przyjaciele": "Paczka przyjaciół",
+    "rodzina": "Dysfunkcyjna rodzina",
+    "tina-fey": "Tina Fey",
+    "amy-poehler": "Amy Poehler",
+    "bar": "Bar",
+    "kawiarnia": "Kawiarnia"
+  },
+  "rekomendacje": {
+    "the-walking-dead": {
+      "nazwa": "The Walking Dead",
+      "czas": "1 dzień 15 godz."
+    },
+    "the-vampire-diaries": {
+      "nazwa": "The Vampire Diaries",
+      "czas": "3 dni 6 godz."
+    },
+    "supernatural": {
+      "nazwa": "Supernatural",
+      "czas": "6 dni 1 godz."
+    },
+    "doctor-who": {
+      "nazwa": "Doctor Who",
+      "czas": "15 dni 12 godz."
+    },
+    "lost": {
+      "nazwa": "Lost",
+      "czas": "3 dni 18 godz."
+    },
+    "twenty-four": {
+      "nazwa": "24",
+      "czas": "6 dni 2 godz."
+    },
+    "scandal": {
+      "nazwa": "Scandal",
+      "czas": "1 dzień 8 godz."
+    },
+    "the-west-wing": {
+      "nazwa": "The West Wing",
+      "czas": "4 dni 20 godz."
+    },
+    "house-of-cards": {
+      "nazwa": "House of Cards",
+      "czas": "1 dzień 9 godz."
+    },
+    "friday-night-lights": {
+      "nazwa": "Friday Night Lights",
+      "czas": "2 dni 8 godz."
+    },
+    "greys-anatomy": {
+      "nazwa": "Grey's Anatomy",
+      "czas": "6 dni 16 godz."
+    },
+    "parenthood": {
+      "nazwa": "Parenthood",
+      "czas": "2 dni 16 godz."
+    },
+    "dexter": {
+      "nazwa": "Dexter",
+      "czas": "3 dni"
+    },
+    "csi-miami": {
+      "nazwa": "CSI: Miami",
+      "czas": "6 dni 22 godz."
+    },
+    "criminal-minds": {
+      "nazwa": "Criminal Minds",
+      "czas": "5 dni 6 godz."
+    },
+    "breaking-bad": {
+      "nazwa": "Breaking Bad",
+      "czas": "2 dni"
+    },
+    "mad-men": {
+      "nazwa": "Mad Men",
+      "czas": "2 dni 9 godz."
+    },
+    "gilmore-girls": {
+      "nazwa": "Gilmore Girls",
+      "czas": "4 dni 16 godz."
+    },
+    "oitnb": {
+      "nazwa": "Orange Is the New Black",
+      "czas": "23 godz."
+    },
+    "always-sunny": {
+      "nazwa": "It's Always Sunny in Philadelphia",
+      "czas": "1 dzień 14 godz."
+    },
+    "arrested-development": {
+      "nazwa": "Arrested Development",
+      "czas": "1 dzień 1 godz."
+    },
+    "weeds": {
+      "nazwa": "Weeds",
+      "czas": "3 dni 4 godz."
+    },
+    "thirty-rock": {
+      "nazwa": "30 Rock",
+      "czas": "2 dni 2 godz."
+    },
+    "parks-and-recreation": {
+      "nazwa": "Parks and Recreation",
+      "czas": "1 dzień 18 godz."
+    },
+    "the-office": {
+      "nazwa": "The Office",
+      "czas": "3 dni 5 godz."
+    },
+    "freaks-and-geeks": {
+      "nazwa": "Freaks and Geeks",
+      "czas": "14 godz."
+    },
+    "how-i-met-your-mother": {
+      "nazwa": "How I Met Your Mother",
+      "czas": "3 dni 2 godz."
+    },
+    "friends": {
+      "nazwa": "Friends",
+      "czas": "3 dni 14 godz."
+    }
+  }
+}
