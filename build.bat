@@ -17,20 +17,20 @@ if exist "requirements.txt" (
 )
 "%PY%" -m pip show pyinstaller >nul 2>&1 || "%PY%" -m pip install pyinstaller
 
-"%PY%" -m PyInstaller --clean --noconfirm --onedir --windowed ^
+"%PY%" -m PyInstaller --clean --noconfirm --onefile --windowed ^
   --collect-all clipspy ^
   --collect-all cffi ^
   --hidden-import=_cffi_backend ^
   --name app ^
   app.py
 
-copy /Y facts.clp dist\app\ >nul
-copy /Y rules.clp dist\app\ >nul
-copy /Y zasoby.json dist\app\ >nul
+copy /Y facts.clp dist\ >nul
+copy /Y rules.clp dist\ >nul
+copy /Y zasoby.json dist\ >nul
 
 if exist build rmdir /s /q build
 if exist app.spec del /q app.spec
 
 echo.
-echo Build znajduje się w folderze: dist\app\
+echo Build znajduje się w folderze: dist\
 pause
